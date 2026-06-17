@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Awareness Training</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <h1>Phishing Awareness Training</h1>
+
+    <section>
+        <h2>What is Phishing?</h2>
+        <p>
+            Phishing is a cyberattack where attackers trick users into revealing
+            sensitive information such as passwords, banking details, and personal data.
+        </p>
+    </section>
+
+    <section>
+        <h2>How to Recognize Phishing Emails</h2>
+        <ul>
+            <li>Suspicious sender address</li>
+            <li>Urgent language</li>
+            <li>Grammar mistakes</li>
+            <li>Unexpected attachments</li>
+            <li>Fake links</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Fake Website Detection</h2>
+        <p>Always check:</p>
+        <ul>
+            <li>HTTPS connection</li>
+            <li>Correct domain name</li>
+            <li>Spelling mistakes</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Social Engineering Tactics</h2>
+        <ul>
+            <li>Urgency</li>
+            <li>Fear</li>
+            <li>Authority</li>
+            <li>Curiosity</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Best Practices</h2>
+        <ul>
+            <li>Enable Multi-Factor Authentication</li>
+            <li>Never share passwords</li>
+            <li>Verify links before clicking</li>
+            <li>Keep software updated</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Quick Quiz</h2>
+
+        <p>Q1: Should you share your password through email?</p>
+        <button onclick="answer(false)">Yes</button>
+        <button onclick="answer(true)">No</button>
+
+        <p id="result"></p>
+    </section>
+    <section>
+    <h2>Real-World Phishing Examples</h2>
+
+    <div class="example">
+        <h3>Example 1: Fake Bank Email</h3>
+        <p><strong>Subject:</strong> Your account has been locked!</p>
+        <p>
+            The email asks the user to click a link and verify banking credentials.
+            The sender address is suspicious and creates urgency to trick the victim.
+        </p>
+    </div>
+
+    <div class="example">
+        <h3>Example 2: Fake PayPal Website</h3>
+        <p>
+            Attackers create websites that look identical to PayPal and ask users
+            to enter login credentials.
+        </p>
+        <p>
+            Real Website: https://www.paypal.com
+            <br>
+            Fake Website: https://www.paypa1.com
+        </p>
+    </div>
+
+    <div class="example">
+        <h3>Example 3: Prize Scam</h3>
+        <p>
+            "Congratulations! You have won an iPhone. Click here to claim."
+            These messages are designed to steal personal information.
+        </p>
+    </div>
+</section>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
